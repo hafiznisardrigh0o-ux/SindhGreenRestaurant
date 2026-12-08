@@ -1,0 +1,17 @@
+{
+  "version": "v0.00",
+  "releaseName": "SindhGreenRestaurant_v0.00",
+  "restaurant": "Sindh Green Restaurant",
+  "tagline": "Good Food \u2022 Good Mood",
+  "location": "Main Bazaar, Ghotki",
+  "owners": [
+    "Zafar Ali Ruk",
+    "Zaheer Ali Ruk",
+    "Naimatullah Ruk"
+  ],
+  "soleAdminAccess": "5-second long press on circular header logo",
+  "coAdminAccess": "Co-Admin button in Profile when promoted by Sole Admin",
+  "recoveryEmail": "hafiznisardrig0o@gmail.com",
+  "defaultSoleAdminPin": "4510",
+  "currency": "Rs."
+}
